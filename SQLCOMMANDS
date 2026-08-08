@@ -1,1 +1,35 @@
+                         SQL COMMANDS
+                              │
+          ┌───────────────────┼───────────────────┐
+          │                   │                   │
+          ▼                   ▼                   ▼
+         DDL                 DML                 DQL
+  Data Definition      Data Manipulation    Data Query Language
+          │                   │                   │
+     ┌────┼────┐          ┌───┼────┐             │
+     │    │    │          │   │    │             │
+   CREATE ALTER DROP    INSERT UPDATE DELETE    SELECT
+     │    │    │
+     │    │    └── Delete table/database
+     │    └─────── Modify structure
+     └──────────── Create structure
 
+
+          SQL COMMANDS
+               │
+       ┌───────┴────────┐
+       │                │
+       ▼                ▼
+      DCL               TCL
+ Data Control      Transaction Control
+    Language            Language
+       │                │
+    ┌──┴──┐         ┌───┼────────┐
+    │     │         │   │        │
+  GRANT REVOKE    COMMIT ROLLBACK SAVEPOINT
+    │     │         │   │        │
+    │     │         │   │        └─ Create rollback point
+    │     │         │   └────────── Undo changes
+    │     │         └────────────── Save changes
+    │     └──────── Remove permission
+    └────────────── Give permission
